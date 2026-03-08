@@ -1,0 +1,8 @@
+{
+  "name": "Bill",
+  "description": "Plataforma inteligente para preparação do ENEM com correção de redação por foto e simulados gerados por IA.",
+  "requestFramePermissions": [
+    "microphone",
+    "camera"
+  ]
+}
